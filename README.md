@@ -1,4 +1,4 @@
-# Deepfake Detection Frontend
+# AI Image Detection Frontend
 
 A lightweight, single-page web interface for detecting AI-generated images. Upload a picture and see whether it is likely **real** or **fake**, with results from two neural networks (Xception and ResNet50) and their ensemble.
 
